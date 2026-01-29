@@ -1,0 +1,213 @@
+@charset "utf-8";
+
+html{
+    font-size: %;
+}
+body{
+    font-family: "Hiragano kaku Gothic ProN", "Hiragano Sans","BIZ UDPGothaic","sans-self";
+}
+a{
+    text-decoration: none;
+}
+
+img{
+    max-width: 100%;
+}
+h2{
+    text-align: center;
+    color: coral;
+}
+
+/*layout*/
+.align-center{
+    text-align: center;
+}
+/*header*/
+.page-header{
+    padding-top: .5rem;
+}
+.logo{
+    width: 310px;
+}
+.main-nav{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap:2.5rem;
+    font-size: 1.5rem;
+}
+.main-nav a:hover{
+    color: goldenrod;
+}
+.cover{
+    background-size: cover;
+    background-position: center bottom;
+    height: 500px;
+}
+.cover-home{
+    background-image: url(cover.jpg);
+}
+.about{
+    max-width: 736px;
+    padding: 0 1.5rem;
+    margin: 3rem auto 4rem;
+    justify-content: center;
+}
+.about p{
+    margin-bottom: 3rem;
+    justify-content: center;
+}
+.page-title{
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 2rem;
+    line-height: 1.4;
+}
+.heading-large{
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+/*button*/
+.btn{
+    display: inline-block;
+    font-size: 1.5rem;
+    background-color: darkturquoise;
+    color: #fff;
+    border-radius: 8px;
+    padding: .75rem 1.5rem;
+    transition: .5s;
+}
+.btn:hover{
+    background-color: blueviolet;
+}
+/*header*/
+.page-header{
+    padding-top: .5rem;
+}
+/*footer*/
+.page-footer{
+    background-image: url(../samscafe/footer1.jpg);
+    background-size: cover;
+    background-position: center;
+    padding-top: 12rem;
+}
+.info{
+    width: 100%;
+    max-width: 544px;
+    margin:auto;
+    padding:0 1.5rem;
+    border-spacing: 0;
+    border-spacing: 0;
+}
+.info th,
+.info td{
+    border-bottom: 1px solid #c9c2bc;
+}
+
+.info th{
+    padding: 1rem;
+    text-align: left;
+    font-weight: normal;
+}
+.info td{
+    padding: 1rem 0;
+}
+.copyright{
+    background-color: #432;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 6rem;
+    color: #fff;
+}
+.p{
+    background-image: url("coverr.jpg");
+}
+
+.moving-image-container {
+    display: flex;
+    justify-content: flex-start;  
+    align-items: center;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.moving-image-container img {
+    width: 500px;
+    height: 500px;
+    margin-right: 20px;
+    animation: moveImages 10s linear infinite;
+}
+
+@keyframes moveImages {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);  
+    }
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+main {
+    padding: 40px 20px;
+}
+
+.menu-section {
+    margin-bottom: 40px;
+}
+
+.menu-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #6a4c3c;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.menu-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #6a4c3c;
+}
+
+.menu-item p {
+    font-size: 1rem;
+    color: #777;
+}
+
+.menu-item span {
+    display: block;
+    margin-top: 10px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #6a4c3c;
+}
